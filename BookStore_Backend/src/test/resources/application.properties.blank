@@ -1,0 +1,28 @@
+
+
+spring.datasource.driver-class-name=org.postgresql.Driver
+spring.datasource.url=jdbc:postgresql://localhost:5432/bookstore
+spring.datasource.username=postgres
+spring.datasource.password=@akash2005
+spring.sql.init.mode=always
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.show-sql=true
+debug=true
+
+#----------------------------------------------------------------------------------------------------------------
+
+#-----------------------------------------------------------
+# JWT secret used for generating JWT tokens, base64 encoded
+#-----------------------------------------------------------
+
+jwt_secret=YXBrX2Jvb2tzdG9yZV9zZWNyZXRfa2V5
+
+#----------------------------------------------------------------------------------------------------------------
+
+#-------------------
+# Stripe secret key
+#-------------------
+
+stripe.key.secret=sk_test_51N...your_actual_key_here
